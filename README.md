@@ -29,6 +29,7 @@ The chatbot is implemented as a single-page application using vanilla JavaScript
 
 ### LLM Provider Abstraction
 Multi-provider support through standardized OpenAI-compatible API interface:
+
 - AI Pipe (OpenAI Proxy)
 - OpenAI Direct API
 - OpenRouter
